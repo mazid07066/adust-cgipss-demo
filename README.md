@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ADUST CGIPSS Website Demo
 
-## Getting Started
+Prototype institutional webpage for the:
 
-First, run the development server:
+**Center for Geospatial Intelligence, Planetary Science and Space Systems (CGIPSS)**  
+Atish Dipankar University of Science & Technology (ADUST)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Purpose
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+This repository demonstrates a proposed web presentation for CGIPSS within the ADUST institutional website.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+The demo is intended for design review and developer handover. In the final university website, the CGIPSS page is intended to be accessed through the Academics navigation under Centers & Institutes.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Technology
 
-## Learn More
+- Next.js
+- TypeScript
+- React
+- Responsive CSS
+- Vercel deployment
 
-To learn more about Next.js, take a look at the following resources:
+## Main Route
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+`/centers-institutes/cgipss`
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The root route redirects directly to the CGIPSS page for demonstration purposes.
 
-## Deploy on Vercel
+## Content Structure
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The prototype includes:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Centre introduction
+- Research areas
+- Strategic operational pillars
+- Leadership
+- Academic and professional engagement
+- Centre announcement
+- Collaboration
+- Contact information
+
+## Development Status
+
+Prototype / demonstration version.
+
+The final production implementation should reuse the existing ADUST global website header, navigation, footer, CMS and backend infrastructure.
+
+## Institution
+
+Atish Dipankar University of Science & Technology  
+Dhaka, Bangladesh
