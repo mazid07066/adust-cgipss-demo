@@ -2,6 +2,7 @@ import Image from "next/image";
 
 import CenterFooter from "@/components/center-footer";
 import LeadershipCard from "@/components/leadership-card";
+import NewsCard from "@/components/news-card";
 import SectionHeading from "@/components/section-heading";
 
 import {
@@ -9,6 +10,10 @@ import {
   cgipssPillars,
   cgipssResearchAreas,
 } from "@/data/centers";
+
+import {
+  cgipssNews,
+} from "@/data/cgipss-news";
 
 export const metadata = {
   title:
@@ -18,8 +23,11 @@ export const metadata = {
 };
 
 export default function CGIPSSPage() {
-  const director = cgipssLeadership[0];
-  const deputyDirectors = cgipssLeadership.slice(1);
+  const director =
+    cgipssLeadership[0];
+
+  const deputyDirectors =
+    cgipssLeadership.slice(1);
 
   return (
     <>
@@ -83,13 +91,33 @@ export default function CGIPSSPage() {
 
       <section className="cgipss-section-nav">
         <div className="container cgipss-section-nav-inner">
-          <a href="#about">About</a>
-          <a href="#research">Research Areas</a>
-          <a href="#pillars">Strategic Structure</a>
-          <a href="#leadership">Leadership</a>
-          <a href="#activities">Activities</a>
-          <a href="#news">News</a>
-          <a href="#contact">Contact</a>
+          <a href="#about">
+            About
+          </a>
+
+          <a href="#research">
+            Research Areas
+          </a>
+
+          <a href="#pillars">
+            Strategic Structure
+          </a>
+
+          <a href="#leadership">
+            Leadership
+          </a>
+
+          <a href="#activities">
+            Activities
+          </a>
+
+          <a href="#news">
+            News
+          </a>
+
+          <a href="#contact">
+            Contact
+          </a>
         </div>
       </section>
 
@@ -139,23 +167,43 @@ export default function CGIPSSPage() {
 
         <div className="container cgipss-facts">
           <article>
-            <strong>2026</strong>
-            <span>Established</span>
+            <strong>
+              2026
+            </strong>
+
+            <span>
+              Established
+            </span>
           </article>
 
           <article>
-            <strong>22 May</strong>
-            <span>Centre inaugurated</span>
+            <strong>
+              22 May
+            </strong>
+
+            <span>
+              Centre inaugurated
+            </span>
           </article>
 
           <article>
-            <strong>04</strong>
-            <span>Operational pillars</span>
+            <strong>
+              04
+            </strong>
+
+            <span>
+              Operational pillars
+            </span>
           </article>
 
           <article>
-            <strong>06+</strong>
-            <span>Research domains</span>
+            <strong>
+              06+
+            </strong>
+
+            <span>
+              Research domains
+            </span>
           </article>
         </div>
       </section>
@@ -172,20 +220,26 @@ export default function CGIPSSPage() {
           />
 
           <div className="research-grid">
-            {cgipssResearchAreas.map((area) => (
-              <article
-                className="research-card"
-                key={area.title}
-              >
-                <span className="research-number">
-                  {area.number}
-                </span>
+            {cgipssResearchAreas.map(
+              (area) => (
+                <article
+                  className="research-card"
+                  key={area.title}
+                >
+                  <span className="research-number">
+                    {area.number}
+                  </span>
 
-                <h3>{area.title}</h3>
+                  <h3>
+                    {area.title}
+                  </h3>
 
-                <p>{area.description}</p>
-              </article>
-            ))}
+                  <p>
+                    {area.description}
+                  </p>
+                </article>
+              )
+            )}
           </div>
         </div>
       </section>
@@ -202,20 +256,26 @@ export default function CGIPSSPage() {
           />
 
           <div className="pillars-grid">
-            {cgipssPillars.map((pillar) => (
-              <article
-                className="pillar-card"
-                key={pillar.title}
-              >
-                <span className="pillar-number">
-                  {pillar.number}
-                </span>
+            {cgipssPillars.map(
+              (pillar) => (
+                <article
+                  className="pillar-card"
+                  key={pillar.title}
+                >
+                  <span className="pillar-number">
+                    {pillar.number}
+                  </span>
 
-                <h3>{pillar.title}</h3>
+                  <h3>
+                    {pillar.title}
+                  </h3>
 
-                <p>{pillar.description}</p>
-              </article>
-            ))}
+                  <p>
+                    {pillar.description}
+                  </p>
+                </article>
+              )
+            )}
           </div>
         </div>
       </section>
@@ -239,12 +299,14 @@ export default function CGIPSSPage() {
           </div>
 
           <div className="deputy-grid">
-            {deputyDirectors.map((person) => (
-              <LeadershipCard
-                key={person.name}
-                person={person}
-              />
-            ))}
+            {deputyDirectors.map(
+              (person) => (
+                <LeadershipCard
+                  key={person.name}
+                  person={person}
+                />
+              )
+            )}
           </div>
         </div>
       </section>
@@ -257,68 +319,75 @@ export default function CGIPSSPage() {
           <SectionHeading
             eyebrow="Engagement"
             title="Research, education and external collaboration"
-            description="CGIPSS provides an institutional platform for research, professional training, student participation and collaboration with national and international stakeholders."
+            description="CGIPSS supports research, professional development, student engagement and collaboration with national and international stakeholders."
           />
 
-          <div className="activities-grid">
+          <div className="activities-grid activities-grid-compact">
             <article>
-              <span>01</span>
+              <span>
+                01
+              </span>
 
               <h3>
                 Research Programmes
               </h3>
 
               <p>
-                Interdisciplinary research involving
-                geospatial technologies, GeoAI, remote
-                sensing, planetary science and space systems.
+                Interdisciplinary research in geospatial
+                technologies, GeoAI, remote sensing,
+                planetary science and space systems.
               </p>
             </article>
 
             <article>
-              <span>02</span>
+              <span>
+                02
+              </span>
 
               <h3>
                 Training & Certification
               </h3>
 
               <p>
-                Short courses, workshops and professional
-                capacity-building activities in specialist
-                geospatial and technological areas.
+                Short courses, workshops and specialist
+                professional capacity development.
               </p>
             </article>
 
             <article>
-              <span>03</span>
+              <span>
+                03
+              </span>
 
               <h3>
                 Student Research
               </h3>
 
               <p>
-                Opportunities for students to engage in
-                interdisciplinary research, applied projects
-                and emerging technology areas.
+                Student participation in interdisciplinary
+                research and applied technology projects.
               </p>
             </article>
 
             <article>
-              <span>04</span>
+              <span>
+                04
+              </span>
 
               <h3>
                 Academic Collaboration
               </h3>
 
               <p>
-                Collaboration across ADUST departments and
-                with external academic and research
-                institutions.
+                Collaboration across ADUST and with
+                external academic and research institutions.
               </p>
             </article>
 
             <article>
-              <span>05</span>
+              <span>
+                05
+              </span>
 
               <h3>
                 Industry & Government
@@ -326,22 +395,23 @@ export default function CGIPSSPage() {
 
               <p>
                 Engagement with government agencies,
-                industry and professional organisations on
-                geospatial and space-related applications.
+                industry and professional organisations.
               </p>
             </article>
 
             <article>
-              <span>06</span>
+              <span>
+                06
+              </span>
 
               <h3>
                 Research Infrastructure
               </h3>
 
               <p>
-                Progressive development of specialist
-                datasets, laboratories and technology
-                platforms supporting the Centre's research.
+                Development of datasets, laboratories
+                and technology platforms supporting
+                research.
               </p>
             </article>
           </div>
@@ -349,53 +419,38 @@ export default function CGIPSSPage() {
       </section>
 
       <section
-        className="section announcement-section"
+        className="section cgipss-news-section"
         id="news"
       >
         <div className="container">
-          <SectionHeading
-            eyebrow="Latest from CGIPSS"
-            title="Centre news and announcements"
-          />
+          <div className="news-section-header">
+            <SectionHeading
+              eyebrow="News & Events"
+              title="Latest from CGIPSS"
+              description="Research activities, institutional developments, workshops and related academic engagements."
+            />
 
-          <article className="cgipss-news-feature">
-            <div className="announcement-image">
-              <Image
-                src="/images/cgipss/cgipss-announcement.png"
-                alt="Official announcement concerning the establishment of CGIPSS"
-                width={1800}
-                height={1000}
-              />
-            </div>
-
-            <div className="announcement-content">
-              <span className="news-date">
-                2026
+            <div className="news-language-note">
+              <span>
+                EN
               </span>
 
-              <h2>
-                ADUST formally establishes the Center for
-                Geospatial Intelligence, Planetary Science
-                and Space Systems
-              </h2>
-
-              <p>
-                Following its inauguration on 22 May 2026,
-                ADUST formally established CGIPSS and
-                appointed its Director and four Deputy
-                Directors through an official order dated
-                13 July 2026.
-              </p>
-
-              <p>
-                The Centre is positioned to begin its
-                institutional research, training and
-                partnership activities under the academic
-                and administrative framework of the
-                University.
-              </p>
+              <span>
+                বাংলা
+              </span>
             </div>
-          </article>
+          </div>
+
+          <div className="news-grid">
+            {cgipssNews.map(
+              (item) => (
+                <NewsCard
+                  key={item.id}
+                  item={item}
+                />
+              )
+            )}
+          </div>
         </div>
       </section>
 
