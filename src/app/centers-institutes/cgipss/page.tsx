@@ -419,40 +419,48 @@ export default function CGIPSSPage() {
       </section>
 
       <section
-        className="section cgipss-news-section"
-        id="news"
+  className="section cgipss-news-section"
+  id="news"
+>
+  <div className="container">
+    <div className="news-heading-row">
+      <div>
+        <span className="eyebrow">
+          News & Events
+        </span>
+
+        <h2 className="news-main-heading">
+          CGIPSS Latest News
+        </h2>
+
+        <p className="news-main-description">
+          Latest research activities, workshops,
+          institutional developments and academic
+          engagements related to CGIPSS.
+        </p>
+      </div>
+
+      <a
+        href="#news"
+        className="news-view-all"
       >
-        <div className="container">
-          <div className="news-section-header">
-            <SectionHeading
-              eyebrow="News & Events"
-              title="Latest from CGIPSS"
-              description="Research activities, institutional developments, workshops and related academic engagements."
-            />
+        View All News
+        <span aria-hidden="true">
+          →
+        </span>
+      </a>
+    </div>
 
-            <div className="news-language-note">
-              <span>
-                EN
-              </span>
-
-              <span>
-                বাংলা
-              </span>
-            </div>
-          </div>
-
-          <div className="news-grid">
-            {cgipssNews.map(
-              (item) => (
-                <NewsCard
-                  key={item.id}
-                  item={item}
-                />
-              )
-            )}
-          </div>
-        </div>
-      </section>
+    <div className="news-grid">
+      {cgipssNews.map((item) => (
+        <NewsCard
+          key={item.id}
+          item={item}
+        />
+      ))}
+    </div>
+  </div>
+</section>
 
       <section className="cgipss-collaboration">
         <div className="container cgipss-collaboration-grid">

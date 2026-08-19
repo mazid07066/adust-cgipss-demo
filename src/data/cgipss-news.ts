@@ -19,12 +19,13 @@ export const cgipssNews: CgipssNewsItem[] = [
     title:
       "ADUST formally establishes the Center for Geospatial Intelligence, Planetary Science and Space Systems",
     excerpt:
-      "Following its inauguration on 22 May 2026, ADUST formally established CGIPSS and appointed its Director and four Deputy Directors.",
+      "Following its inauguration, ADUST formally established CGIPSS and appointed its Director and four Deputy Directors to lead the Centre's strategic activities.",
     date: "2026-07-13",
-    displayDate: "13 July 2026",
+    displayDate: "Jul 13, 2026",
     language: "en",
-    category: "Institutional",
-    image: "/images/cgipss/cgipss-announcement.png",
+    category: "Featured News",
+    image:
+      "/images/cgipss/cgipss-announcement.png",
   },
 
   {
@@ -33,10 +34,12 @@ export const cgipssNews: CgipssNewsItem[] = [
       "প্রযুক্তিনির্ভর কৃষির সম্ভাবনা নিয়ে এডাস্টে জিআইএস ও রিমোট সেন্সিং কর্মশালা",
     excerpt:
       "কৃষিতে আধুনিক প্রযুক্তির ব্যবহার ও সম্ভাবনা তুলে ধরতে এডাস্টে জিআইএস ও রিমোট সেন্সিং বিষয়ক কর্মশালা অনুষ্ঠিত হয়েছে।",
-    date: "2026-08-17",
-    displayDate: "১৭ আগস্ট ২০২৬",
+    date: "2026-08-16",
+    displayDate: "Aug 16, 2026",
     language: "bn",
-    category: "Workshop",
+    category: "Events & Workshops",
+    image:
+      "/images/cgipss/news/gis-remote-sensing-workshop.webp",
     href:
       "https://adust.edu.bd/adust-news/6a81f29d338476fd7d824c80",
     external: true,
